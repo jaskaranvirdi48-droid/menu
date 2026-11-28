@@ -1214,7 +1214,7 @@
     }
 
     function createWhatsAppUrl(order) {
-      const phone = String(settings.whatsappNumber || "919876543210").replace(/\D/g, "");
+      const phone = String(settings.whatsappNumber || "919041780560").replace(/\D/g, "");
       const lines = order.items.map((i) => `• ${i.qty}x ${i.name} — ₹${i.lineTotal}`).join("\n");
 
       let msg = `*NEW TABLE ORDER — ${settings.restaurantName.toUpperCase()}*\n`;
